@@ -1,5 +1,5 @@
 ### Documento de visão
-
+&nbsp;&nbsp;&nbsp;&nbsp; [Documento de Visão](https://github.com/Haimrik/cos482-g3-pesquisa/wiki/Documento-de-Vis%C3%A3o)
 ### Reuniões
 
 &nbsp;&nbsp;&nbsp;&nbsp; [Reunião 18/09/2017](https://github.com/Haimrik/cos482-g3-pesquisa/wiki/Reuni%C3%A3o-18_09_19)

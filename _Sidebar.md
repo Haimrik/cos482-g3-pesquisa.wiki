@@ -10,4 +10,4 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp; [Plano da 1ª iteração]()
 
-&nbsp;&nbsp;&nbsp;&nbsp; [Plano da 2ª iteração[()
+&nbsp;&nbsp;&nbsp;&nbsp; [Plano da 2ª iteração]()

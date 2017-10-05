@@ -8,6 +8,6 @@
 
 ### Planos de iteração
 
-&nbsp;&nbsp;&nbsp;&nbsp; [Plano da 1ª iteração]()
+&nbsp;&nbsp;&nbsp;&nbsp; [Plano da 1ª iteração](https://github.com/Haimrik/cos482-g3-pesquisa/wiki/Plano-da-1%C2%AA-itera%C3%A7%C3%A3o)
 
 &nbsp;&nbsp;&nbsp;&nbsp; [Plano da 2ª iteração]()

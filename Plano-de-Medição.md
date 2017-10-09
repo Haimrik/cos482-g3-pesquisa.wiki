@@ -3,14 +3,14 @@
 1. Escopo
 
    1. Contexto organizacional
-     * Descrever a visão geral do projeto, software e processos da organização, aos quais o documento se aplica.
-     * Descrever informações de contexto do projeto tais como tecnologias e ferramentas usadas; data de início e fim; perfil dos membros da equipe, papéis; domínio e requisitos do produto.
+     * O objetivo do negócio é obter nota 10 na disciplina até 12/2017 através do planejamento e desenvolvimento do sistema proposto que tem o objetivo simplificar o modo como os estudantes e os professores lidam com todo o processo de Pesquisa tanto no Mestrado quanto no Doutorado. Por ser um processo atualmente gerenciado de maneira direta e pessoal, requer que diversos papéis e documentos sejam passados entre diferentes pessoas para avaliação e validação, o que torna A solução será um sistema Web desenvolvido com a plataforma de desenvolvimento Jhipster. O grupo é formado por uma equipe com interesses em diferentes áreas da computação, com capacidade de desenvolver e entregar o sistema requisitado.
+     
 
    2. Problema
-     * Descrever os principais problemas ou desafios da equipe, no contexto atual, que impactam no alcance dos objetivos do projeto/negócio e podem ser analisados através da medição e análise dos indicadores.
+     * Um desafio da equipe é garantir o trabalho constante do grupo seja realizado semanalmente para que o projeto consiga fluir
 
    3. Motivação
-     * Descrever, brevemente, os eventos que motivaram o plano de medição organizacional, sua origem, atividades realizadas.
+     * O uso de planos de medição é essencial para a garantia de que os processos estão sendo seguidos corretamente. Além disso, também são úteis para que possa ser observado, por meio de indicadores, quais pontos do processo não estão de acordo com o previsto, além do que pode ser melhorado. 
 
    4. Glossário de termos
      * Listar em ordem alfabética e descrever termos específicos da organização ou projeto, por exemplo, nome de software, artefato ...

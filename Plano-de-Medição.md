@@ -7,10 +7,10 @@
      
 
    2. Problema
-     * Um desafio da equipe é garantir o trabalho constante do grupo seja realizado semanalmente para que o projeto consiga fluir
+     * Um desafio da equipe é garantir o trabalho constante do grupo seja realizado semanalmente para que o projeto consiga fluir mesmo que a equipe tenha diversas outras disciplinas na faculdade e estágios para lidar 
 
    3. Motivação
-     * O uso de planos de medição é essencial para a garantia de que os processos estão sendo seguidos corretamente. Além disso, também são úteis para que possa ser observado, por meio de indicadores, quais pontos do processo não estão de acordo com o previsto, além do que pode ser melhorado. 
+     * O uso de planos de medição é essencial para a garantia de que os processos estão sendo seguidos corretamente. Além disso, também são úteis para que possa ser observado, por meio de indicadores, quais pontos do processo não estão de acordo com o previsto, além do que pode ser melhorado.
 
    4. Glossário de termos
      * _**Listar em ordem alfabética e descrever termos específicos da organização ou projeto, por exemplo, nome de software, artefato ...**_

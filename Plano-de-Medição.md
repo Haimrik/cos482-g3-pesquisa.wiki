@@ -13,7 +13,7 @@
      * O uso de planos de medição é essencial para a garantia de que os processos estão sendo seguidos corretamente. Além disso, também são úteis para que possa ser observado, por meio de indicadores, quais pontos do processo não estão de acordo com o previsto, além do que pode ser melhorado. 
 
    4. Glossário de termos
-     * Listar em ordem alfabética e descrever termos específicos da organização ou projeto, por exemplo, nome de software, artefato ...
+     * _**Listar em ordem alfabética e descrever termos específicos da organização ou projeto, por exemplo, nome de software, artefato ...**_
 
 2. Plano GQ(I)M
 
